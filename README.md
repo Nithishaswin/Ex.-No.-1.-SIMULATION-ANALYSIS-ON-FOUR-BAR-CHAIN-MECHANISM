@@ -26,7 +26,7 @@
 3.LINK3=80.
 4.LINK4=80.
 5.THE ANGLE 02=52.
-Thus the simulation is successfully performed through Virtual Lab.
+Thus the simulation is successfully performed through Virtual Labs.
 ```
 ## Output:
 <img width="1920" height="1080" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/20bff348-82cc-4987-b575-0765ac448760" />
